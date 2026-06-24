@@ -1,0 +1,20 @@
+# Build output
+/build/
+/out/
+*.o
+*.obj
+*.exe
+*.pdb
+
+# Runtime-generated directories
+/logs/
+/cards/
+/images/
+/config/arcadecardemu.toml
+
+# Editor / tooling
+/.vs/
+/.vscode/
+/.idea/
+compile_commands.json
+CMakeUserPresets.json
